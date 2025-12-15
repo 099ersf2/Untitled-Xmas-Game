@@ -1,2 +1,2 @@
 # Untitled-Xmas-Game
-The next ARPG
+The next RPG
